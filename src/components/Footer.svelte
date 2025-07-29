@@ -4,6 +4,8 @@
   <p class="text-sm sm:text-md text-center sm:text-left">
     © 2025 Mel Garcia. All Rights Reserved.
   </p>
+
+  <!--  
   <p
     class="text-sm sm:text-md flex items-center justify-center sm:justify-start flex-wrap"
   >
@@ -20,4 +22,7 @@
       class="inline h-4 sm:h-5 align-text-bottom ml-1"
     />
   </p>
+  -->
+
+
 </footer>

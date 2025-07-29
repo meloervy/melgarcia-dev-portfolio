@@ -13,9 +13,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# public
-public/
-
 # environment variables
 .env
 .env.production
@@ -28,12 +25,3 @@ public/
 
 # vs code
 .vscode/
-
-# AI Context
-AI.md
-
-# TODO list
-TODO.md
-
-# Notes
-NOTES.md

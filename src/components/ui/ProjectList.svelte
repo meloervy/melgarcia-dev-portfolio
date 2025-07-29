@@ -9,7 +9,6 @@
   let videoRef: HTMLVideoElement | null = null;
   let videoPlayTimeout: number;
 
-  // --- FIX: Get the video source from the media array ---
   $: videoSrc = project.media.find((item) => item.type === "video")?.src;
 
   const categoryIconMap = {

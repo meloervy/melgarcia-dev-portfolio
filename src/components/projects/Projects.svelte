@@ -233,19 +233,18 @@
       {#key selectedCategory + selectedLanguage + viewMode}
         {#if viewMode === "grid"}
           <div
-            class="grid grid-cols-1 md:grid-cols-2 gap-8"
-            in:fade={{ duration: 200 }}
+            class="grid grid-cols-1 md:grid-cols-2 gap-8 fade-in"
           >
             {#each filteredProjects as project, i (project.slug)}
-              <div in:fade={{ duration: 300, delay: i * 75 }}>
+              <div>
                 <ProjectCard {project} />
               </div>
             {/each}
           </div>
         {:else}
-          <div class="space-y-4" in:fade={{ duration: 200 }}>
+          <div class="space-y-4 fade-in">
             {#each filteredProjects as project, i (project.slug)}
-              <div in:slide={{ duration: 250, delay: i * 50, axis: "y" }}>
+              <div>
                 <ProjectList {project} />
               </div>
             {/each}
