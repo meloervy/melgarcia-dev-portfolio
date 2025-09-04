@@ -1,11 +1,10 @@
 <script lang="ts">
-	import Sparkles from '../ui/Sparkles.svelte';
 	import TextFlip from '../ui/TextFlip.svelte';
 	import DownloadResume from '../ui/DownloadResume.svelte';
-	// import GridBackground from './ui/GridBackground.svelte';
 
 	const name = 'Mel Garcia';
 
+	
 	const roles = [
 		['Full Stack', '#4CAF50', '6000'],
 		['Frontend', '#2196F3', '3000'],
@@ -23,7 +22,7 @@
 			<!-- Left Side: Text Information -->
 			<div class="w-full md:w-3/8 mt-6 md:mt-0 md:pr-6 md:border-r md:border-gray-700">
 				<div class="text-left">
-					<Sparkles text={name} />
+					<h1 class="text-4xl font-bold">{name}</h1>
 					<TextFlip role={roles} />
 
 					<p class="text-gray-300">{bio}</p>

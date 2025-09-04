@@ -24,6 +24,4 @@
         </ul>
     </div>
 
-
-
 </section>

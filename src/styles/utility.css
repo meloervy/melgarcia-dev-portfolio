@@ -23,8 +23,17 @@
     font-family: 'JetBrains Mono', monospace;
   }
 
+  title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8rem;
+    line-height: 1.4;
+    font-weight: 800;
+  }
+
   h1 {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 4rem;
+    line-height: 1.2;
     font-weight: 700;
     color: var(--primary-text);
   }
