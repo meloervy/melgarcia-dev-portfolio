@@ -6,16 +6,10 @@ import AboutSection from '../components/about/AboutSection.svelte';
 import Expertise from '../components/about/Expertise.svelte';
 import Experience from '../components/about/Experience.svelte';
 import Education from '../components/about/Education.svelte';
-import Certifications from '../components/about/Certifications.svelte';
-import Highlights from '../components/about/Highlights.svelte';
-import Achievements from '../components/about/Achievements.svelte';
-import Contact from '../components/about/Contact.svelte';
-
-import { personal } from '../data/personal.ts';
 
 ---
 
-<Layout title={`About | ${personal.name}`}>
+<Layout title={`About | Mel Garcia`}>
   
   <AboutSection client:visible />
 
@@ -24,13 +18,5 @@ import { personal } from '../data/personal.ts';
   <Experience />
 
   <Education />
-
-  <Certifications />
-
-  <Highlights />
-
-  <Achievements />
-
-  <Contact />
 
 </Layout>

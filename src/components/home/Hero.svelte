@@ -1,49 +1,40 @@
 <script lang="ts">
-	import TextFlip from '../ui/TextFlip.svelte';
+	import { personal } from '../../data/personal';
 	import DownloadResume from '../ui/DownloadResume.svelte';
+	import SocialLinks from '../SocialLinks.svelte';
 
-	const name = 'Mel Garcia';
-
-	
-	const roles = [
-		['Full Stack', '#4CAF50', '6000'],
-		['Frontend', '#2196F3', '3000'],
-		['Backend', '#F44336', '3000']
-	];
-
-	const bio =
-		'Dev specializing in building websites, web applications, and mobile apps using modern frameworks and latest technologies.';
+	const { name, role, bio } = personal;
 </script>
 
-<section class="relative fade-in">
-
-	<div class="relative z-10 mx-auto px-4">
-		<div class="flex flex-col-reverse items-center md:flex-row md:items-start">
+<section class="relative fade-in min-h-[80vh] flex items-center justify-center py-16 md:py-20">
+	<div class="relative z-10 mx-auto px-4 w-full">
+		<div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12">
 			<!-- Left Side: Text Information -->
-			<div class="w-full md:w-3/8 mt-6 md:mt-0 md:pr-6 md:border-r md:border-gray-700">
-				<div class="text-left">
-					<h1 class="text-4xl font-bold">{name}</h1>
-					<TextFlip role={roles} />
-
-					<p class="text-gray-300">{bio}</p>
-
-					<div class="mt-6">
-						<DownloadResume />
-					</div>
+			<div
+				class="w-full md:w-1/2 lg:w-2/5 text-center md:text-left order-2 md:order-1"
+			>
+				<h1 class="text-5xl lg:text-8xl font-bold">{name}</h1>
+				<h2 class="text-xl lg:text-4xl text-accent-blue font-semibold mt-2 mb-4">
+					{role}
+				</h2>
+				<p class="text-gray-300 max-w-md mx-auto md:mx-0">{bio}</p>
+				<div class="mt-8 flex flex-col items-center md:items-start gap-4">
+					<DownloadResume />
 				</div>
 			</div>
 
 			<!-- Right Side: Image -->
-			<div class="w-full md:w-5/8 md:pl-6">
+			<div
+				class="w-full md:w-1/2 lg:w-2/5 flex justify-center order-1 md:order-2"
+			>
 				<div class="flex justify-center">
 					<img
 						src="/images/portrait.png"
 						alt="Mel Garcia Profile"
-						class="w-3/4 md:w-auto md:h-auto"
+						class="w-2/3 sm:w-1/2 md:w-full max-w-sm rounded-full shadow-lg shadow-blue-500/10"
 					/>
 				</div>
 			</div>
 		</div>
 	</div>
 </section>
-
